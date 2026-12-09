@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://torched-el-dorado-hills-production.up.railway.app/sitemap.xml
